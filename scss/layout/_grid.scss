@@ -1,3 +1,5 @@
+@use "sass:math";
+
 *,
 ::after,
 ::before {
@@ -25,7 +27,7 @@
     @if($i==13 or $i==5 or $i==9) {
         .col-#{$i} {
             float: $left;
-            width: (100% / ($grid-cols-count / $i));
+            width: math.div(100%, math.div($grid-cols-count, $i));
         }
     }
 }
@@ -35,7 +37,7 @@
         @if($i==18) {
             .col-xs-#{$i} {
                 float: $left;
-                width: (100% / ($grid-cols-count / $i));
+                width: math.div(100%, math.div($grid-cols-count, $i));
             }
         }
     }
@@ -46,7 +48,7 @@
         @if($i==6) {
             .col-sm-#{$i} {
                 float: $left;
-                width: (100% / ($grid-cols-count / $i));
+                width: math.div(100%, math.div($grid-cols-count, $i));
             }
         }
     }
@@ -56,7 +58,7 @@
     @for $i from 1 through $grid-cols-count {
         .col-md-#{$i} {
             float: $left;
-            width: (100% / ($grid-cols-count / $i));
+            width: math.div(100%, math.div($grid-cols-count, $i));
         }
     }
 }
@@ -65,7 +67,7 @@
     @for $i from 1 through $grid-cols-count {
         .col-lg-#{$i} {
             float: $left;
-            width: (100% / ($grid-cols-count / $i));
+            width: math.div(100%, math.div($grid-cols-count, $i));
         }
     }
 }

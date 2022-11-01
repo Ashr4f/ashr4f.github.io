@@ -1,3 +1,5 @@
+@use "sass:math";
+
 @mixin clearfix($extend: true) {
   @if $extend==true {
     @extend %clearfix;
@@ -165,7 +167,7 @@
 
 
 @function strip-unit($value) {
-  @return $value / ($value * 0 + 1);
+  @return math.div($value, $value * 0 + 1);
 }
 
 @mixin fluid-type($min-vw, $max-vw, $min-font-size, $max-font-size) {
@@ -205,7 +207,7 @@
   }
 
   @for $i from 1 through length($colors) {
-    $percentage: $i / length($colors);
+    $percentage: math.div($i, length($colors));
     $keyframe: percentage($percentage);
 
     #{$keyframe} {

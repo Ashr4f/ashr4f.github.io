@@ -1,9 +1,11 @@
+@use "sass:math";
+
 $baseFontSize : 16;
 
 @function rem($pixels, $context: $baseFontSize) {
-    @return #{$pixels/$context}rem;
+    @return #{math.div($pixels, $context)}rem;
 }
 
 @function em($pixels, $context: $baseFontSize) {
-    @return #{$pixels/$context}em;
+    @return #{math.div($pixels, $context)}em;
 }
