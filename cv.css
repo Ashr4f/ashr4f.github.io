@@ -38,7 +38,7 @@
   section:last-child { margin-bottom: 0; }
   .main h2 { border-bottom: .35mm solid var(--rule); padding-bottom: var(--s1); margin-bottom: var(--s3); }
 
-  .contact a, .contact span { display: flex; align-items: center; gap: var(--s2); margin-bottom: var(--s2); font-size: 9pt; }
+  .contact > a { display: flex; align-items: center; gap: var(--s2); margin-bottom: var(--s2); font-size: 9pt; }
   .contact svg { width: 4.4mm; height: 4.4mm; flex: none; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
   .skills dt { font-weight: 600; color: var(--accent-2); font-size: 9pt; margin-top: var(--s2); }
@@ -120,5 +120,5 @@
     .contact { order: 4 !important; }
     section, .page .main > section { margin-bottom: 30px; }
     .job-head { flex-wrap: wrap; row-gap: 2px; }
-    .contact a, .contact span, .skills dt, .skills dd, .plain li, .dates, .lead { font-size: 10pt; }
+    .contact > a, .skills dt, .skills dd, .plain li, .dates, .lead { font-size: 10pt; }
   }
