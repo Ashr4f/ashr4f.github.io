@@ -81,6 +81,16 @@
     .dl { display: none; }
   }
 
+  /* Links: underline grows on hover or keyboard focus, invisible in print */
+  .lnk, .contact a > span {
+    color: inherit; text-decoration: none;
+    background: linear-gradient(currentColor, currentColor) no-repeat 0 100% / 0 1px;
+    transition: background-size .25s ease;
+  }
+  .lnk:hover, .lnk:focus-visible, .contact a:hover > span, .contact a:focus-visible > span { background-size: 100% 1px; }
+  .lnk:focus-visible, .contact a:focus-visible { outline: none; }
+  @media (prefers-reduced-motion: reduce) { .lnk, .contact a > span { transition: none; } }
+
   /* Download button, screen only */
   .dl {
     position: fixed; right: 20px; bottom: 20px; z-index: 10;
