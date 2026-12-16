@@ -78,11 +78,6 @@
     .contact h2 { grid-column: 1 / -1; }
   }
 
-  @media print {
-    body { background: none; }
-    .page { margin: 0; box-shadow: none; }
-    .dl { display: none; }
-  }
 
   /* Links: blue and underlined, so they read as links without hovering */
   .lnk, .contact a > span {
@@ -127,4 +122,11 @@
     .skills dt, .skills dd, .side-text { font-size: 10pt; }
     .work { grid-template-columns: 1fr; row-gap: 0; }
     .work dd { margin-bottom: 10px; }
+  }
+
+  /* Last, so it wins over the screen rules above */
+  @media print {
+    body { background: none; }
+    .page { margin: 0; box-shadow: none; }
+    .dl { display: none; }
   }
