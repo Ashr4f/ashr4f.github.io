@@ -54,6 +54,8 @@
   h1 { margin: 0; font-size: 32pt; font-weight: 800; line-height: 1.05; color: var(--accent); letter-spacing: -.6pt; }
   .headline { margin: var(--s1) 0 var(--s4); font-size: 13.5pt; font-weight: 300; color: var(--accent-2); }
   .profile { font-size: 10.2pt; line-height: 1.55; }
+  .main b { font-weight: 600; color: var(--text); }
+  .main i { color: var(--muted); }
 
   .job { margin-bottom: var(--s4); }
   .job:last-child { margin-bottom: 0; }
