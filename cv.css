@@ -127,6 +127,7 @@
   /* Last, so it wins over the screen rules above */
   @media print {
     body { background: none; }
-    .page { margin: 0; box-shadow: none; }
+    /* Grow instead of clipping, so too much content makes a 3rd page and the build fails */
+    .page { margin: 0; box-shadow: none; height: auto; min-height: 297mm; overflow: visible; }
     .dl { display: none; }
   }
