@@ -1,7 +1,0 @@
-$dir: rtl;
-
-html {
-  direction: if-rtl(rtl);
-}
-
-@import "screen.scss";
