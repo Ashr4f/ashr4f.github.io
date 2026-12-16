@@ -1,5 +1,5 @@
   /* Inter variable font (SIL Open Font License 1.1, rsms.me/inter), served from assets/ */
-  @font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: block; src: url("assets/inter-latin-wght-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("assets/inter-latin-wght-normal.woff2") format("woff2"); }
   :root {
     --bg: #f6fafd;
     --side: #e3f0fa;
