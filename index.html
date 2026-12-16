@@ -32,20 +32,18 @@
 
     <section>
       <h2>Skills</h2>
-      <dl class="skills">
-        <dt>Front-end</dt>
-        <dd>TypeScript, JavaScript (ES6, OOP), React, Next.js (SSR, SEO), Vite, Apollo Client, Zustand, Redux, HTML, SCSS, Tailwind, Bootstrap, Three.js / react-three-fiber, GSAP</dd>
-        <dt>Back-end</dt>
-        <dd>Node.js, GraphQL (Apollo Server), Express, Strapi, Neptune (Gremlin), DynamoDB, PostgreSQL (Supabase), MongoDB, C# (.NET, Razor)</dd>
-        <dt>Cloud and payments</dt>
-        <dd>AWS CDK, Lambda, Step Functions, SQS, S3, SES, Stripe</dd>
-        <dt>Desktop and mobile</dt>
-        <dd>Electron / CEF, Expo (React Native), Unity modding (BepInEx, Harmony)</dd>
-        <dt>Quality</dt>
-        <dd>Vitest, Playwright, code review, GitHub Actions</dd>
-        <dt>Tools</dt>
-        <dd>Git, GitHub, Jira, Figma, Claude Code, MCP</dd>
-      </dl>
+      <div class="skills">
+        <h4>Front-end</h4>
+        <ul class="tags"><li>TypeScript</li><li>React</li><li>Next.js</li><li>Vite</li><li>Apollo Client</li><li>Zustand</li><li>Redux</li><li>Tailwind</li><li>SCSS</li><li>Bootstrap</li><li>Three.js</li><li>GSAP</li></ul>
+        <h4>Back-end</h4>
+        <ul class="tags"><li>Node.js</li><li>GraphQL</li><li>Express</li><li>Strapi</li><li>Neptune</li><li>DynamoDB</li><li>PostgreSQL</li><li>MongoDB</li><li>C# / .NET</li></ul>
+        <h4>Cloud and payments</h4>
+        <ul class="tags"><li>AWS CDK</li><li>Lambda</li><li>Step Functions</li><li>SQS</li><li>S3</li><li>Stripe</li></ul>
+        <h4>Apps</h4>
+        <ul class="tags"><li>Electron / CEF</li><li>Expo</li><li>Unity modding</li></ul>
+        <h4>Workflow</h4>
+        <ul class="tags"><li>Claude Code</li><li>MCP</li><li>Vitest</li><li>Playwright</li><li>GitHub Actions</li><li>Jira</li><li>Figma</li></ul>
+      </div>
     </section>
 
   </aside>
@@ -55,8 +53,7 @@
     <p class="headline">Senior full-stack developer</p>
 
     <section>
-      <h2>Profile</h2>
-      <p>Full-stack developer shipping web products since 2019, self-motivated and autonomous. At Mango3D I build the Lychee Library end to end: React and Next.js front ends, a GraphQL backend on AWS, the creator portal and the reviewer tool inside Lychee Slicer. I love new technology and use AI coding agents every day, with my own review, standup and release tooling around them. Every change still goes through a real review and a test before it ships.</p>
+      <p class="profile">I've been building for the web since 2019. At Mango3D I work on Lychee, a 3D printing slicer, and I build a big part of its web side: the <strong>3D model Library</strong>, the <strong>creator portal</strong>, the <strong>GraphQL API</strong> behind them, and the <strong>review tool</strong> inside the desktop app. I like trying new tools early, and AI agents are now part of how I work every day.</p>
     </section>
 
     <section>
@@ -64,18 +61,17 @@
 
       <div class="job">
         <div class="job-head">
-          <h3>Full-stack developer <span>at <a class="lnk" href="https://lychee.co" target="_blank" rel="noopener">Mango3D (Lychee Slicer)</a></span></h3>
-          <span class="dates">Mar 2024 - present</span>
+          <h3>Full-stack developer <span>at <a class="lnk" href="https://lychee.co" target="_blank" rel="noopener">Mango3D (Lychee)</a></span></h3>
+          <span class="dates">Mar 2024 - now</span>
         </div>
-        <p class="lead">3D printing software: Lychee Slicer, the Lychee 3D model Library and marketplace, lychee.co, AI 3D generation.</p>
         <ul>
-          <li><b>Lychee Library web app.</b> Server-side rendering and SEO with shared login across lychee.co and the Library, one-shot model purchases next to subscription access, theme pages with their sitemap, model comments.</li>
-          <li><b>Creator portal (libadmin).</b> Rebuilt it with multi-creator accounts, model sales with the commission shown to creators, chunked uploads for large print files, a homepage editor with banner ordering and the creator submission form.</li>
-          <li><b>Library Manager in Lychee Slicer.</b> The reviewer tool inside the desktop app (CEF, React, Redux): review pipeline, homepage content management, creator answers shown to reviewers.</li>
-          <li><b>GraphQL backend and AWS.</b> Creator portal API, review pipeline and archiving, creator stats through an event bus, Black Friday checkout with 2 and 3-year plans and a retention offer, cache observability. Shared TypeScript schema package and CDK lambdas for media processing, uploads and purchases.</li>
-          <li><b>lychee.co and Strapi CMS.</b> Google sign-in, safer login flow (POST forms, no tokens in URLs), CMS-driven menus, homepage and block-based landing pages, Black Friday and Printmas campaigns.</li>
-          <li><b>AI products.</b> Lychee Gen (sketch to image, 3D print-on-demand shop, fixes to AI credit reservation and retries) and Lychee Studio, a node-based AI editor (Next.js, React Flow, Drizzle, Clerk) with comments, mentions, invitations and notifications.</li>
-          <li><b>Team.</b> Member of the web reviewers team, I review and merge across the web repos and coordinate weekly staging and production releases with the team. Taking over ownership of payments.</li>
+          <li><strong>Built the Lychee Library web app</strong> with server-side rendering for SEO, one login shared with lychee.co, model purchases next to subscriptions, theme pages and comments.</li>
+          <li><strong>Rebuilt the creator portal</strong> so one account can manage several creators, sell models, see the commission on each sale and upload large print files.</li>
+          <li><strong>Wrote the reviewer tool inside Lychee Slicer</strong> (CEF, React, Redux) that the team uses to approve models and run the Library homepage.</li>
+          <li><strong>Work across the GraphQL API and AWS:</strong> creator portal endpoints, the review pipeline, creator stats through an event bus, and the Black Friday checkout with 2 and 3-year plans.</li>
+          <li><strong>On lychee.co and its Strapi CMS:</strong> Google sign-in, a safer login flow, landing pages built from CMS blocks, and the Black Friday and Printmas campaigns.</li>
+          <li><strong>Shipped features on our AI products:</strong> sketch to image and a print-on-demand shop in Lychee Gen, comments, mentions and invitations in Lychee Studio.</li>
+          <li><strong>Part of the web reviewers team:</strong> I review and merge PRs across the web repos and help ship the weekly releases. Now taking over payments.</li>
         </ul>
       </div>
 
@@ -85,9 +81,9 @@
           <span class="dates">2021 - 2024</span>
         </div>
         <ul>
-          <li>Led front-end development of dynamic websites from Figma and Photoshop mockups, on the company's in-house CMS.</li>
-          <li>Wrote the front-end in Razor against a C# back-end and extended the CMS itself, including its admin panel.</li>
-          <li>Kept ongoing client projects maintained and upgraded.</li>
+          <li>Led the front-end of client websites, from Figma and Photoshop mockups to production, on the agency's own CMS.</li>
+          <li>Wrote Razor views on a C# back-end and added features to the CMS and its admin panel.</li>
+          <li>Kept live client projects maintained and up to date.</li>
         </ul>
       </div>
 
@@ -115,7 +111,7 @@
     </section>
     <section>
       <h2>Interests</h2>
-      <ul class="plain tight">
+      <ul class="tags">
         <li>Continuous learning</li>
         <li>New technologies</li>
         <li>Cultures</li>
@@ -129,62 +125,59 @@
   <div class="main">
     <section>
       <h2>Experience (continued)</h2>
-
       <div class="job">
         <div class="job-head">
-          <h3>Trainee front-end developer <span>at <a class="lnk" href="https://webadev.pro" target="_blank" rel="noopener">Webadev</a></span></h3>
+          <h3>Trainee front-end developer <span>at <a class="lnk" href="https://www.webadev.com/" target="_blank" rel="noopener">Webadev</a></span></h3>
           <span class="dates">2019 - 2020</span>
         </div>
         <ul>
-          <li>Built static websites from scratch or from design sketches.</li>
-          <li>Integrated front-end with a Zend Framework back-end, handled content editing and project maintenance.</li>
+          <li>Built static websites from scratch or from design sketches, and hooked them up to a Zend Framework back-end.</li>
+          <li>Handled content updates and maintenance on client projects.</li>
         </ul>
       </div>
     </section>
 
     <section>
-      <h2>AI-assisted engineering</h2>
-      <div class="job">
-        <ul>
-          <li><b>Claude Code every day,</b> with parallel agents and sessions in separate git worktrees, so several features and reviews move at once without stepping on each other.</li>
-          <li><b>Review I can trust.</b> I wrote a deep-review skill: the whole diff against the real base, independent finder agents per risk class, then a separate verifier per finding, so only proven issues reach the report.</li>
-          <li><b>Skills for the routine work.</b> A daily standup skill that rebuilds yesterday from commits, PRs, deploys and Jira, and a release-note skill that turns a production release into a plain-language note for the whole team.</li>
-          <li><b>Guardrails as hooks.</b> A PreToolUse hook blocks merges into protected branches and production deploys unless I approved that exact one, plus a usage guard that stops work near the weekly limit.</li>
-          <li><b>MCP servers</b> wired into the workflow: GitHub, Jira and Confluence, AWS (read-only), Figma, Slack, Supabase.</li>
-        </ul>
-      </div>
+      <h2>How I work with AI</h2>
+      <ul class="bullets">
+        <li>I use <strong>Claude Code every day</strong>, often with several sessions and agents running in parallel, each on its own git worktree.</li>
+        <li>I wrote <strong>my own code review skill</strong>: separate agents hunt for problems by type of risk, then another agent has to prove each finding before it reaches me.</li>
+        <li>Other skills I wrote <strong>fill in my daily standup</strong> from my commits, PRs and Jira, and <strong>draft the release note</strong> after each production deploy.</li>
+        <li><strong>Hooks act as guardrails.</strong> One blocks any merge to a protected branch or production deploy unless I approved that exact one.</li>
+        <li>Connected through MCP to GitHub, Jira, AWS (read-only), Figma, Slack and Supabase.</li>
+      </ul>
     </section>
 
     <section>
       <h2>Side projects</h2>
-      <p class="lead intro">I build things on the side to try new tools before I need them at work.</p>
+      <p class="intro">I build things on the side, mostly to try new tools before I need them at work.</p>
       <div class="job">
         <div class="job-head">
-          <h3><a class="lnk" href="https://prixmo.be" target="_blank" rel="noopener">Prixmo</a> <span>(<a class="lnk" href="https://prixmo.be" target="_blank" rel="noopener">prixmo.be</a>)</span></h3>
-          <span class="dates">2026 - in progress</span>
+          <h3><a class="lnk" href="https://prixmo.be" target="_blank" rel="noopener">Prixmo</a> <span class="badge">Coming soon</span></h3>
+          <span class="dates">2026</span>
         </div>
-        <p>A grocery list app for Belgium that sends each product to the store where it costs the least. In active development, coming soon. Expo (web, iOS, Android), Supabase, Node.js.</p>
+        <p>A grocery list app for Belgium that tells you which store sells each product cheapest. Expo for web, iOS and Android, with Supabase and Node.js behind it.</p>
       </div>
       <div class="job">
         <div class="job-head">
-          <h3><a class="lnk" href="https://github.com/Ashr4f/claude-discord-sessions" target="_blank" rel="noopener">claude-discord-sessions</a> <span>(<a class="lnk" href="https://github.com/Ashr4f/claude-discord-sessions" target="_blank" rel="noopener">github.com/Ashr4f</a>)</span></h3>
+          <h3><a class="lnk" href="https://github.com/Ashr4f/claude-discord-sessions" target="_blank" rel="noopener">claude-discord-sessions</a> <span class="badge">Open source</span></h3>
           <span class="dates">2026</span>
         </div>
-        <p>Talk to each Claude Code session in its own Discord channel: permission prompts as Allow / Deny buttons, questions as clickable forms, an always-on watcher that wakes a session when you message it and shares the work between several machines. Extended from Anthropic's open-source Discord plugin (MCP channel server, Node.js).</p>
+        <p>Lets me talk to each Claude Code session from its own Discord channel, approve permissions with a button and answer its questions from my phone. A small watcher wakes sessions on demand, even across machines. Built on Anthropic's open-source Discord plugin.</p>
       </div>
       <div class="job">
         <div class="job-head">
-          <h3>Valheim mods <span>(<a class="lnk" href="https://github.com/Ashr4f?tab=repositories&amp;language=c%23" target="_blank" rel="noopener">github.com/Ashr4f</a>)</span></h3>
+          <h3>Valheim mods <span class="badge">Open source</span></h3>
           <span class="dates">2026</span>
         </div>
-        <p>Six open-source mods (<a class="lnk" href="https://github.com/Ashr4f/ModBlocker" target="_blank" rel="noopener">ModBlocker</a>, <a class="lnk" href="https://github.com/Ashr4f/FeatureBlocker" target="_blank" rel="noopener">FeatureBlocker</a>, <a class="lnk" href="https://github.com/Ashr4f/Bifrost" target="_blank" rel="noopener">Bifrost</a>, <a class="lnk" href="https://github.com/Ashr4f/Skal" target="_blank" rel="noopener">Skal</a>, <a class="lnk" href="https://github.com/Ashr4f/PinFilters" target="_blank" rel="noopener">PinFilters</a>, <a class="lnk" href="https://github.com/Ashr4f/RtDBrightener" target="_blank" rel="noopener">RtDBrightener</a>), built with AI coding agents: C#, BepInEx, Harmony runtime patching, GitHub Actions builds.</p>
+        <p>Six mods built with AI agents in C# with BepInEx and Harmony: <a class="lnk" href="https://github.com/Ashr4f/ModBlocker" target="_blank" rel="noopener">ModBlocker</a>, <a class="lnk" href="https://github.com/Ashr4f/FeatureBlocker" target="_blank" rel="noopener">FeatureBlocker</a>, <a class="lnk" href="https://github.com/Ashr4f/Bifrost" target="_blank" rel="noopener">Bifrost</a>, <a class="lnk" href="https://github.com/Ashr4f/Skal" target="_blank" rel="noopener">Skal</a>, <a class="lnk" href="https://github.com/Ashr4f/PinFilters" target="_blank" rel="noopener">PinFilters</a> and <a class="lnk" href="https://github.com/Ashr4f/RtDBrightener" target="_blank" rel="noopener">RtDBrightener</a>.</p>
       </div>
       <div class="job">
         <div class="job-head">
           <h3>Portable Claude Code setup</h3>
           <span class="dates">2026</span>
         </div>
-        <p>My instructions, memory, skills and hooks in one repo with installers for Windows, Linux and macOS, so every machine starts with the same rules.</p>
+        <p>My Claude Code instructions, memory, skills and hooks in one repo, with installers for Windows, Linux and macOS.</p>
       </div>
     </section>
   </div>

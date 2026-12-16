@@ -41,9 +41,13 @@
   .contact > a { display: flex; align-items: center; gap: var(--s2); margin-bottom: var(--s2); font-size: 9pt; }
   .contact svg { width: 4.4mm; height: 4.4mm; flex: none; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
-  .skills dt { font-weight: 600; color: var(--accent-2); font-size: 9pt; margin-top: var(--s2); }
-  .skills dt:first-child { margin-top: 0; }
-  .skills dd { margin: .5mm 0 0; font-size: 9pt; line-height: 1.45; }
+  .skills h4 { margin: var(--s2) 0 var(--s1); font-size: 8.6pt; font-weight: 600; color: var(--accent-2); }
+  .skills h4:first-child { margin-top: 0; }
+  .tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 1.3mm; }
+  .tags li {
+    font-size: 8.2pt; line-height: 1.35; padding: .55mm 2.2mm; border-radius: 99px;
+    background: #fff; border: .3mm solid var(--rule); color: var(--text);
+  }
   .plain { list-style: none; padding: 0; }
   .plain li { margin-bottom: var(--s2); font-size: 9pt; line-height: 1.4; }
   .plain li:last-child { margin-bottom: 0; }
@@ -53,20 +57,33 @@
 
   h1 { margin: 0; font-size: 32pt; font-weight: 800; line-height: 1.05; color: var(--accent); letter-spacing: -.6pt; }
   .headline { margin: var(--s1) 0 var(--s4); font-size: 13.5pt; font-weight: 300; color: var(--accent-2); }
-  .intro { margin-bottom: var(--s3); }
+  .intro { margin-bottom: var(--s3); color: var(--muted); }
+  .profile {
+    font-size: 10.2pt; line-height: 1.55; padding-left: var(--s3);
+    border-left: 1mm solid var(--light);
+  }
+  .profile strong { font-weight: 600; color: var(--accent); }
 
   .job { margin-bottom: var(--s4); }
   .job:last-child { margin-bottom: 0; }
   .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s3); margin-bottom: var(--s1); }
-  .job h3 { margin: 0; font-size: 10.5pt; font-weight: 600; color: var(--text); }
+  .job h3 { margin: 0; font-size: 11pt; font-weight: 700; color: var(--text); }
   .job h3 span { font-weight: 400; color: var(--accent-2); }
-  .dates { flex: none; font-size: 9pt; color: var(--muted); }
+  .dates {
+    flex: none; font-size: 8.4pt; font-weight: 500; color: var(--accent);
+    background: var(--side); padding: .4mm 2.4mm; border-radius: 99px;
+  }
+  .badge {
+    display: inline-block; margin-left: 1.5mm; vertical-align: 1px;
+    font-size: 7.6pt; font-weight: 600; letter-spacing: .02em; color: var(--accent);
+    background: var(--side); padding: .2mm 2mm; border-radius: 99px;
+  }
   .lead { color: var(--muted); font-size: 9pt; margin-bottom: var(--s2); }
-  .job ul { padding-left: 4.5mm; }
-  .job li { margin-bottom: var(--s1); padding-left: .5mm; }
-  .job li:last-child { margin-bottom: 0; }
-  .job li::marker { color: var(--light); }
-  .job li b { font-weight: 600; color: var(--accent); }
+  .job ul, .bullets { padding-left: 4.5mm; }
+  .job li, .bullets li { margin-bottom: var(--s1); padding-left: .5mm; }
+  .job li:last-child, .bullets li:last-child { margin-bottom: 0; }
+  .job li::marker, .bullets li::marker { color: var(--light); }
+  .job strong, .bullets strong { font-weight: 600; color: var(--accent); }
   .stack { margin-top: var(--s2); font-size: 8.6pt; color: var(--muted); }
 
   /* Wide phones and tablets: contact links in two columns */
@@ -120,5 +137,6 @@
     .contact { order: 4 !important; }
     section, .page .main > section { margin-bottom: 30px; }
     .job-head { flex-wrap: wrap; row-gap: 2px; }
-    .contact > a, .skills dt, .skills dd, .plain li, .dates, .lead { font-size: 10pt; }
+    .contact > a, .plain li { font-size: 10pt; }
+    .tags li { font-size: 9pt; }
   }
